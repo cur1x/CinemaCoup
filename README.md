@@ -60,3 +60,33 @@ Full captures are sitting at the root of this repository if you want the whole t
 The obvious fix is to revalidate the file after opening it and before executing it, pin the signer thumbprint, restrict the pipe ACL, and stop trusting caller supplied arguments the way it does right now. Until then hold tight any machines with Maxon App / Red Giant installed.
 
 If you have a problem with this repository, contact Maxon support.
+
+## Security Research Notice
+
+> [!WARNING]
+> **Security Research / Proof of Concept**
+>
+> CinemaCoup contains proof-of-concept material demonstrating a Windows local privilege escalation vulnerability. The included code is capable of attempting to obtain an elevated administrator process.
+
+This repository is published for security research, vulnerability analysis, and educational purposes.
+
+### Responsible Use
+
+- Only conduct testing in isolated environments or systems you own or have explicit authorization to assess.
+- Do not deploy the proof of concept against third-party systems without authorization.
+- Do not use this research to facilitate unauthorized access or privilege escalation.
+- Review the source code before executing any research material.
+
+### Vulnerability Disclosure
+
+If you identify additional security issues, please follow responsible disclosure practices and notify the affected vendor where appropriate.
+
+For information about reporting security issues involving this repository, see [SECURITY.md](SECURITY.md).
+
+### Legal Disclaimer
+
+All materials are provided **AS IS**, without warranty of any kind.
+
+The author is not responsible for misuse, damage, or unauthorized activity involving this research. Publication does not constitute authorization to test third-party systems.
+
+
