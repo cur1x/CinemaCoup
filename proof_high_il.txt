@@ -1,0 +1,17 @@
+
+Captured 2026-12-12 08:59:25 from the shell spawned by the PoC
+File: %TEMP%\zp_lpe\proof2.txt (written by the elevated payload via whoami /groups)
+
+Mandatory Label\High Mandatory Level                          Label            S-1-16-12288
+NT AUTHORITY\Local account and member of Administrators group Well-known group S-1-5-114   Mandatory group, Enabled by default, Enabled group
+BUILTIN\Administrators                                        Alias            S-1-5-32-544   Mandatory group, Enabled by default, Enabled group, Group owner
+
+Notes:
+- S-1-16-12288 is High Mandatory Level, i.e. the elevated administrator token,
+  not the Medium-integrity filtered token of the launching process.
+- BUILTIN\Administrators (S-1-5-32-544) is present and Enabled.
+- The interactive shell was observed on the desktop as:
+    cmd.exe  PID 28592  Session 3  MainWindowTitle "Administrator:  ZEROPOINT-ELEVATED"
+  Parent: stage.exe (PID 26028), child of the service worker.
+- taskkill /PID 28592 from the medium-integrity research shell returned
+  "Access is denied", confirming the shell runs at a higher integrity level.

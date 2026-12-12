@@ -1,0 +1,38 @@
+CinemaCoup - service log excerpt
+Source: C:\ProgramData\Maxon\Logs\InstallHelper.log
+Captured 2026-12-12, tail of the round-1 TOCTOU burst.
+
+The service queues launches for the caller-supplied path, then rejects the
+swapped image because the signature check already ran. Workers that picked up
+the job before the swap execute the replaced file; the rest fail here.
+
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer: C:\Users\aiden\AppData\Local\Temp\zp_lpe\stage.exe
+26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+26-12-12 08:59:24 [INF] InstallHelper: Run installer result: 84300 with exit code 1063
+26-12-12 08:59:24 [INF] InstallHelper: Run installer result: 84300 with exit code 1063
+26-12-12 08:59:24 [INF] InstallHelper: Run installer result: 84300 with exit code 1063
+26-12-12 08:59:24 [INF] InstallHelper: Run installer result: 84300 with exit code 1
+26-12-12 08:59:24 [INF] InstallHelper: Run installer result: 84300 with exit code 1
+26-12-12 08:59:25 [INF] InstallHelper: Run installer result: 84300 with exit code 1063

@@ -1,0 +1,23 @@
+CinemaCoup - publisher check evidence
+
+the install path accepts the file only when WinVerifyTrust returns valid and
+the signer's simple display name equals "Maxon Computer GmbH". there is no
+thumbprint pinning, so any file with a valid maxon signature passes.
+
+bait used by the PoC (byte-for-byte copy of the shipped helper):
+
+  C:\Program Files\Maxon\Services\InstallHelper.exe
+    Get-AuthenticodeSignature -> Valid
+    Signer SimpleName         -> Maxon Computer GmbH
+
+sha256 of the bait:
+
+  f41f2833feaef623c4088e81f9362c5fa292fa57bd9d803a3a402eb507589f3e
+
+after the swap, workers that had already passed the gate re-opened the same
+path and found a copy of cmd.exe:
+
+  26-12-12 08:59:24 [ERR] InstallHelper: The installer signature is invalid.
+
+i.e. the check had already completed on the signed file; the worker did not
+repeat it.
